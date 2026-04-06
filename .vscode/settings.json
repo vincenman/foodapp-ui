@@ -1,0 +1,67 @@
+{
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3306,
+            "driver": "MySQL",
+            "name": "jdbc:mysql://localhost:33060/fooddb",
+            "database": "fooddb",
+            "username": "root"
+        },
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 33060,
+            "driver": "MySQL",
+            "database": "fooddb",
+            "username": "root",
+            "name": "foodb"
+        },
+        {
+            "pgOptions": {
+                "ssl": {
+                    "rejectUnauthorized": true
+                }
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "dpg-d79n4mdactks73da35v0-a.oregon-postgres.render.com",
+            "port": 5432,
+            "askForPassword": true,
+            "sshOptions": {
+                "port": 22
+            },
+            "driver": "PostgreSQL",
+            "database": "fooddb_eqw6",
+            "username": "root",
+            "name": "fooddb_eqw6"
+        },
+        {
+            "pgOptions": {
+                "ssl": {
+                    "rejectUnauthorized": true
+                }
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "dpg-d79n4mdactks73da35v0-a.oregon-postgres.render.com",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "POSTGRESFOODDB",
+            "password": "goOtuN4fvKfEFKRB4hLXlhMhd9KWr9Uu",
+            "database": "fooddb_eqw6",
+            "username": "root"
+        }
+    ]
+}
